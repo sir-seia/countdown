@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Fuzzy+Bubbles:wght@700&family=Satisfy&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    font-family: 'Satisfy', cursive;
+}
+
+body{
+    background-image: url('7.JPG');
+    background-size: cover;
+    overflow: hidden;
+}
+
+/* div{
+    background-image: radial-gradient(rgb(25, 218, 112), rgb(58, 247, 247), rgb(25, 218, 112), rgb(58, 247, 247));
+    text-align: center;
+} */
+
+#hny{
+    font-size: 120px;
+    /*background-image: radial-gradient(rgb(25, 218, 112), rgb(58, 247, 247), rgb(25, 218, 112), rgb(58, 247, 247));*/
+    color: white;
+    text-align: center;
+}
+
+#time{
+    text-align: center;
+    /*background-color: white;*/
+    font-size: 100px;
+    color: white;
+    border: 0;
+    padding: 0;
+}
+
+.from{
+    text-align: right;
+    font-size: 30px;
+    margin-top: 30%;
+    background-image: radial-gradient(rgb(25, 218, 112), rgb(58, 247, 247), rgb(25, 218, 112), rgb(58, 247, 247));
+    text-align: center;
+}
+
+table{
+    margin-left: 25%;
+}
+
+table td{
+    border-radius: 10px;
+}
+
+
+/*External CSS*/
+
+body {
+    text-align: center;
+}
+
+h1 {
+    color: #20c1dd;
+    font-weight: 100;
+    font-size: 40px;
+    margin: 40px 0px 20px;
+}
+
+#happyNewYear-div {
+    font-family: sans-serif;
+    color: #fff;
+    display: inline-block;
+    font-weight: 100;
+    text-align: center;
+    font-size: 30px;
+}
+
+#happyNewYear-div{
+    font-size: 120px;
+}
+
+#happyNewYear-div > div {
+    padding: 10px;
+    border-radius: 3px;
+    /* background: white; */
+    display: inline-block;
+}
+
+#happyNewYear-div div > span {
+    padding: 15px;
+    border-radius: 3px;
+    /* background: #20c1dd; */
+    display: inline-block;
+}
+
+.smalltext {
+    padding-top: 5px;
+    font-size: 30px;
+}
